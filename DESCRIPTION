@@ -1,0 +1,24 @@
+Package: polsarR
+Title: Polarimetric SAR Processing and Analysis Tools for R
+Version: 0.1.0
+Authors@R: person("Nivas Raj", role = c("aut", "cre"),
+                  comment = c(GitHub = "nivasrajmoorthi"))
+Description: An R-native toolkit for processing and analysing polarimetric
+    SAR (Synthetic Aperture Radar) data, currently focused on NISAR L-band
+    GSLC (Geocoded Single Look Complex, L2) HDF5 products. Provides
+    memory-safe tiled reading of large complex datasets, radiometric
+    calibration, thermal noise removal, dB conversion, Refined Lee speckle
+    filtering, and polarimetric target decompositions (Pauli,
+    Cloude-Pottier H/A/Alpha, Freeman-Durden 3-component, Yamaguchi
+    4-component, and m-Chi/m-Delta dual-pol fallback). Designed
+    exclusively for R users working with full-pol (HH/HV/VH/VV) or
+    dual-pol (HH/HV) SAR products too large to fit in memory.
+License: MIT
+Depends: R (>= 4.1)
+Imports:
+    rhdf5,
+    terra,
+    progress
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.1

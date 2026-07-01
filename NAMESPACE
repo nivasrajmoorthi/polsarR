@@ -1,0 +1,18 @@
+# Run roxygen2::roxygenise() locally to regenerate from @export tags in R/
+
+export(read_gslc_meta)
+export(read_scale_factor)
+export(read_noise_profile)
+export(read_tile_cmat)
+export(read_complex_aoi)
+export(refined_lee_rast)
+export(process_pol_tiled)
+export(pauli_decomposition)
+export(ha_alpha_decomposition)
+export(freeman_durden_decomposition)
+export(yamaguchi4_decomposition)
+export(mchi_mdelta_decomposition)
+
+importFrom(rhdf5, h5read, h5ls)
+importFrom(terra, rast, values, focal, global, mosaic, writeRaster, crs, ext)
+importFrom(progress, progress_bar)
